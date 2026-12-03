@@ -374,6 +374,8 @@
 	{"cidr_block":"64.177.0.0/21","ip_address":"64.177.0.0","ip_address_mask":21,"ip_address_cnt":2048,"region":"US-MN"},
 	{"cidr_block":"64.177.112.0/20","ip_address":"64.177.112.0","ip_address_mask":20,"ip_address_cnt":4096,"region":"US-IL"},
 	{"cidr_block":"64.177.16.0/20","ip_address":"64.177.16.0","ip_address_mask":20,"ip_address_cnt":4096,"region":"US-MO"},
+	{"cidr_block":"64.177.224.0/20","ip_address":"64.177.224.0","ip_address_mask":20,"ip_address_cnt":4096,"region":"US-GA"},
+	{"cidr_block":"64.177.240.0/20","ip_address":"64.177.240.0","ip_address_mask":20,"ip_address_cnt":4096,"region":"CL-RM"},
 	{"cidr_block":"64.177.32.0/21","ip_address":"64.177.32.0","ip_address_mask":21,"ip_address_cnt":2048,"region":"ES-M"},
 	{"cidr_block":"64.177.40.0/21","ip_address":"64.177.40.0","ip_address_mask":21,"ip_address_cnt":2048,"region":"US-GA"},
 	{"cidr_block":"64.177.48.0/20","ip_address":"64.177.48.0","ip_address_mask":20,"ip_address_cnt":4096,"region":"US-GA"},

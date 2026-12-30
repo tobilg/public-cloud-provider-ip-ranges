@@ -69953,6 +69953,7 @@
 	{"cloud_provider":"Vultr","cidr_block":"64.177.112.0/20","ip_address":"64.177.112.0","ip_address_mask":20,"ip_address_cnt":4096,"region":"US-IL"},
 	{"cloud_provider":"Vultr","cidr_block":"64.177.16.0/20","ip_address":"64.177.16.0","ip_address_mask":20,"ip_address_cnt":4096,"region":"US-MO"},
 	{"cloud_provider":"Vultr","cidr_block":"64.177.208.0/21","ip_address":"64.177.208.0","ip_address_mask":21,"ip_address_cnt":2048,"region":"BR-SP"},
+	{"cloud_provider":"Vultr","cidr_block":"64.177.216.0/21","ip_address":"64.177.216.0","ip_address_mask":21,"ip_address_cnt":2048,"region":"MX-CMX"},
 	{"cloud_provider":"Vultr","cidr_block":"64.177.224.0/20","ip_address":"64.177.224.0","ip_address_mask":20,"ip_address_cnt":4096,"region":"US-GA"},
 	{"cloud_provider":"Vultr","cidr_block":"64.177.240.0/20","ip_address":"64.177.240.0","ip_address_mask":20,"ip_address_cnt":4096,"region":"CL-RM"},
 	{"cloud_provider":"Vultr","cidr_block":"64.177.32.0/21","ip_address":"64.177.32.0","ip_address_mask":21,"ip_address_cnt":2048,"region":"ES-M"},
